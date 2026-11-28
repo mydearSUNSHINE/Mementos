@@ -1,0 +1,115 @@
+
+*{box-sizing:border-box}
+html{min-height:100%}
+body{
+  margin:0;
+  color:#241b3d;
+  font:17px/1.75 Georgia,serif;
+  background-color:#0a0820;
+  background-image:
+    radial-gradient(circle at 20px 20px, rgba(255,245,160,.95) 0 1.5px, transparent 1.8px),
+    radial-gradient(circle at 80px 50px, rgba(210,180,255,.8) 0 1.3px, transparent 1.7px),
+    radial-gradient(circle at 140px 25px, rgba(255,255,255,.75) 0 1.1px, transparent 1.6px),
+    linear-gradient(180deg,#130c35 0%,#171042 18%,#2e1a63 42%,#4f2b86 68%,#7051a8 100%);
+  background-size:160px 90px,160px 90px,160px 90px,100% 100%;
+}
+a{color:#4d2ca0}
+a:hover{color:#2a7dbc}
+.wrap{
+  max-width:900px;
+  margin:28px auto;
+  padding:16px;
+  background:rgba(10,7,30,.25);
+  border:3px double #cfc1ff;
+  box-shadow:0 0 0 3px rgba(255,255,255,.15),0 12px 28px rgba(0,0,0,.28);
+}
+.head{
+  background:linear-gradient(180deg,#241352 0%,#4d3390 100%);
+  color:#fff8ff;
+  border:2px solid #d6c8ff;
+  padding:18px 18px 14px;
+  margin-bottom:18px;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.15);
+}
+.head h1{
+  margin:0;
+  font-size:2.15rem;
+  font-style:italic;
+  letter-spacing:.03em;
+  text-shadow:0 1px 0 #000, 0 0 10px rgba(255,255,255,.15);
+}
+.head h1::after{
+  content:"\A Codyplayz's personal game journal";
+  white-space:pre;
+  display:block;
+  font:12px/1.5 Verdana,Arial,sans-serif;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+  color:#e4d7ff;
+  opacity:.95;
+  margin-top:4px;
+}
+.small,nav,footer{font:12px/1.6 Verdana,Arial,sans-serif;color:#f0e9ff}
+nav{margin-top:12px}
+nav a{
+  display:inline-block;
+  margin:0 10px 8px 0;
+  padding:6px 10px;
+  text-decoration:none;
+  color:#fffefb;
+  background:#6d55bf;
+  border:1px solid #e8deff;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);
+}
+nav a:hover{background:#836dda;text-decoration:none}
+article{
+  background:#e7ddff;
+  border:2px solid #c5b1ff;
+  padding:26px 28px;
+  box-shadow:inset 0 0 0 3px #f7f2ff;
+}
+article h2{
+  margin:0 0 12px;
+  font-size:2rem;
+  font-weight:normal;
+  color:#2a154f;
+  border-bottom:1px solid #b7a2ec;
+  padding-bottom:6px;
+}
+p{margin:0 0 1.1em}
+footer{margin:16px 4px 0;text-align:center;color:#f3efff}
+.media-placeholder{background:#f1e9ff;border:1px dashed #9f8cc5;color:#4d3f6a;text-align:center;padding:42px 20px;margin:25px 0;font:13px/1.6 monospace}.media-placeholder small{display:block;margin-top:8px}
+.archive-list{padding-left:22px}
+.archive-list li{margin:10px 0}
+.secret-note{font:11px monospace;color:#b7afc4;margin-top:25px}.secret-note a{color:#d8cff4}
+.game-shot{margin:24px 0;text-align:center}.game-shot img{display:block;width:100%;max-width:100%;height:auto;image-rendering:auto;border:2px solid #7864b9;box-shadow:0 0 0 4px #f4eeff;background:#fff}
+.soundbar{display:flex;align-items:center;flex-wrap:wrap;gap:10px;background:#f4eeff;border:1px solid #c3b3f0;padding:9px 12px;margin:0 0 20px;font:12px/1.5 Verdana,Arial,sans-serif}.soundbar button{background:#6d55bf;color:#fff;border:1px solid #ece4ff;padding:5px 9px;font:inherit;cursor:pointer}.soundbar .sound-status{color:#56467e}
+.button-link{display:inline-block;border:1px solid currentColor;padding:8px 13px;text-decoration:none;font:13px monospace;background:rgba(255,255,255,.08)}
+.muted{opacity:.67}
+[hidden]{display:none!important}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+body.broken{
+  background-color:#070707;
+  background-image:
+    repeating-linear-gradient(0deg, rgba(255,255,255,.045) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg,#040404 0%,#12080f 45%,#070707 100%);
+  color:#e0d2df;
+}
+.broken .wrap{background:rgba(0,0,0,.45);border:2px solid #6c2f41;box-shadow:0 0 0 2px rgba(255,0,51,.12),0 0 28px rgba(255,0,51,.18)}
+.broken .head{background:linear-gradient(180deg,#080808 0%,#18070b 100%);border-color:#67273a;color:#f7f0f3;position:relative;overflow:hidden}
+.broken .head::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 0%,rgba(255,0,76,.08) 12%,transparent 24%,transparent 68%,rgba(89,158,255,.08) 82%,transparent 100%);pointer-events:none}
+.broken .head h1{text-shadow:0 0 10px rgba(255,255,255,.12),0 0 1px #fff;letter-spacing:.25em;font-style:normal}
+.broken .head h1::after{content:"\A a journal of my time with the game";color:#f2d7df;opacity:.9}
+.broken nav a{background:#170c12;border-color:#774052;color:#f2e9ee}
+.broken nav a:hover{background:#2b0f18}
+.broken article{background:#0e0c12;border:1px solid #553746;box-shadow:inset 0 0 0 1px rgba(255,255,255,.05)}
+.broken article h2{color:#f2d5df;border-bottom-color:#503645}
+.broken a{color:#e6b7c9}
+.broken .small,.broken footer{color:#b5a3af}
+.broken .game-shot img{border-color:#442733;box-shadow:0 0 0 2px #180d12}
+.broken .media-placeholder{background:#241e2b;border-color:#73637b;color:#c8b9c9}
+.broken .soundbar{background:#1a141b;border-color:#50384d}.broken .soundbar button{color:#f3ebf5;background:#2c1e2a;border-color:#8a7599}.broken .soundbar .sound-status{color:#cbb3be}
+.terminal{background:#10131b;color:#e9e5e2;font:16px/1.9 monospace;white-space:pre-wrap;padding:26px;border:1px solid #353a49}
+.broken .terminal{min-height:145px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:clamp(17px,3vw,24px);line-height:1.65;cursor:pointer;user-select:none;overflow-wrap:anywhere;border-color:#5c4251;background:#0d0b10}
+.conversation-next{display:block;width:100%;margin:14px 0 7px;background:#171925;color:#eee4ee;border:1px solid #666076;padding:13px 16px;letter-spacing:.13em;cursor:pointer;font:13px monospace}.conversation-next:hover,.conversation-next:focus-visible{background:#393043}.conversation-hint{font:11px monospace;color:#aca4ad;text-align:center}.broken #conversation-finish-wrap{text-align:center;margin-top:28px}
